@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crjn84h5j4bom"
-path="res://.godot/imported/morelmas.png-cf5ce2b05b31c8cbdedc98319e54f139.ctex"
+uid="uid://c6mohjwhty2ho"
+path="res://.godot/imported/Alien_jump.png-0047ae243d264086e8da55ae54c591c5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://morelmas.png"
-dest_files=["res://.godot/imported/morelmas.png-cf5ce2b05b31c8cbdedc98319e54f139.ctex"]
+source_file="res://Alien_jump.png"
+dest_files=["res://.godot/imported/Alien_jump.png-0047ae243d264086e8da55ae54c591c5.ctex"]
 
 [params]
 

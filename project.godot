@@ -18,13 +18,15 @@ config/icon="res://icon.svg"
 [autoload]
 
 ImlecYonetici="*uid://bip8mvovfevki"
+MuzikYonetici="*uid://djncqrhqx8wk6"
+OlumEkrani="*uid://c0fevs725g7y6"
+OyunArayuzu="*uid://c55axjhukfo42"
 
 [display]
 
 window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-mouse_cursor/custom_image="uid://qla7st8483cl"
 
 [input]
 

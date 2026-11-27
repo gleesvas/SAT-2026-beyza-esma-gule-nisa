@@ -5,6 +5,7 @@ extends Area2D
 
 # Portala giren oyuncuların listesi
 var players_in_portal: Array[Node2D] = []
+var gecis_yapiliyor: bool = false
 
 
 func _ready() -> void:
@@ -29,6 +30,9 @@ func _on_body_exited(body: Node2D) -> void:
 
 
 func _check_level_complete() -> void:
+	if gecis_yapiliyor:
+		return
+
 	var total_players := get_tree().get_nodes_in_group("players").size()
 	var remaining_diamonds := get_tree().get_nodes_in_group("elmaslar").size()
 	
@@ -38,11 +42,12 @@ func _check_level_complete() -> void:
 	# Hem tüm oyuncular portala girmiş olmalı hem de hiç elmas kalmamış olmalı
 	if players_in_portal.size() >= total_players and total_players > 0:
 		if remaining_diamonds == 0:
-			print("GEÇİŞ BAŞARILI: Sonraki haritaya geçiliyor...")
-			call_deferred("_change_scene")
+			gecis_yapiliyor = true
+			print("GEÇİŞ BAŞARILI: Bölüm tamamlandı paneli açılıyor...")
+			call_deferred("_bolumu_bitir")
 		else:
 			print("GEÇİŞ ENGELLENDİ: Toplanması gereken ", remaining_diamonds, " elmas daha var!")
 
 
-func _change_scene() -> void:
-	get_tree().change_scene_to_file(next_scene_path)
+func _bolumu_bitir() -> void:
+	OyunArayuzu.bolum_tamamlandi(next_scene_path)

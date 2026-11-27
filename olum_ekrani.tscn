@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://c0fevs725g7y6"]
+
+[ext_resource type="Script" uid="uid://fpvnfapf0mbe" path="res://olum_ekrani.gd" id="1_ncujm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ncujm"]
+bg_color = Color(0.1254902, 0.14117648, 0.24705882, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r7y8d"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f8qgp"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wfdge"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n1mvj"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="OlumEkrani" type="CanvasLayer" unique_id=1120521646]
+layer = 10
+script = ExtResource("1_ncujm")
+
+[node name="ArkaPlan" type="ColorRect" parent="." unique_id=599922240]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.09019608)
+
+[node name="Panel" type="Panel" parent="ArkaPlan" unique_id=1208506376]
+custom_minimum_size = Vector2(400, 250)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ncujm")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ArkaPlan/Panel" unique_id=1329376191]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="BaslikLabel" type="Label" parent="ArkaPlan/Panel/VBoxContainer" unique_id=312648670]
+layout_mode = 2
+text = "OYUN BİTTİ"
+horizontal_alignment = 1
+
+[node name="YenidenDeneButon" type="Button" parent="ArkaPlan/Panel/VBoxContainer" unique_id=1462842229]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_r7y8d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_f8qgp")
+text = "YENİDEN DENE"
+
+[node name="CikisButon" type="Button" parent="ArkaPlan/Panel/VBoxContainer" unique_id=1750862072]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_wfdge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_n1mvj")
+text = "VAZGEÇ"

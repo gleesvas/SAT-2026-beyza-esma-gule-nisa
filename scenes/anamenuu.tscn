@@ -244,6 +244,54 @@ corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o0c6j"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1gxu3"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_avk2p"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_10h44"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ckje"]
 bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
 border_width_left = 2
@@ -267,94 +315,6 @@ corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qirbi"]
-content_margin_left = 20.0
-content_margin_top = 20.0
-content_margin_right = 20.0
-content_margin_bottom = 20.0
-bg_color = Color(0.1254902, 0.14117648, 0.24705882, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5fp0f"]
-bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vmfb6"]
-bg_color = Color(0.15518999, 0.092770986, 0.36510372, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l4xj2"]
-bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kg1oe"]
-bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5kivf"]
-bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cvv3b"]
-bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
-corner_radius_top_left = 12
-corner_radius_top_right = 12
-corner_radius_bottom_right = 12
-corner_radius_bottom_left = 12
 
 [node name="anamenuu" type="Control" unique_id=2065927231]
 layout_mode = 3
@@ -535,12 +495,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -120.0
-offset_top = -74.5
-offset_right = 120.0
-offset_bottom = 74.5
+offset_left = -147.5
+offset_top = -20.0
+offset_right = 157.5
+offset_bottom = 30.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 20
 
 [node name="Bolum1" type="Button" parent="BolumlerPaneli/HBoxContainer" unique_id=967794895]
 custom_minimum_size = Vector2(45, 0)
@@ -572,6 +533,22 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_wh7jw")
 theme_override_styles/hover = SubResource("StyleBoxFlat_7l13j")
 text = "3"
 
+[node name="Bolum4" type="Button" parent="BolumlerPaneli/HBoxContainer" unique_id=1942610060]
+custom_minimum_size = Vector2(45, 4)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_o0c6j")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1gxu3")
+text = "4"
+
+[node name="Bolum5" type="Button" parent="BolumlerPaneli/HBoxContainer" unique_id=768595175]
+custom_minimum_size = Vector2(45, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_avk2p")
+theme_override_styles/hover = SubResource("StyleBoxFlat_10h44")
+text = "5"
+
 [node name="KapatButonu" type="Button" parent="BolumlerPaneli" unique_id=1557723007]
 layout_mode = 1
 anchors_preset = 1
@@ -587,81 +564,6 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_1ckje")
 theme_override_styles/hover = SubResource("StyleBoxFlat_7uyd8")
 text = "X"
 
-[node name="NasilOynanirPaneli" type="Panel" parent="." unique_id=458537814]
-visible = false
-custom_minimum_size = Vector2(650, 450)
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -371.0
-offset_top = -280.0
-offset_right = 371.0
-offset_bottom = 280.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_qirbi")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="NasilOynanirPaneli" unique_id=479448421]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 20
-
-[node name="BaslikLabel" type="Label" parent="NasilOynanirPaneli/VBoxContainer" unique_id=705354942]
-layout_mode = 2
-theme_override_font_sizes/font_size = 24
-text = "shadow and light"
-horizontal_alignment = 1
-
-[node name="Gorsel" type="TextureRect" parent="NasilOynanirPaneli/VBoxContainer" unique_id=547009073]
-custom_minimum_size = Vector2(0, 160)
-layout_mode = 2
-expand_mode = 1
-stretch_mode = 5
-
-[node name="AciklamaLabel" type="Label" parent="NasilOynanirPaneli/VBoxContainer" unique_id=1429133969]
-layout_mode = 2
-horizontal_alignment = 1
-vertical_alignment = 3
-autowrap_mode = 2
-
-[node name="HBoxContainer" type="HBoxContainer" parent="NasilOynanirPaneli/VBoxContainer" unique_id=1854458042]
-layout_mode = 2
-theme_override_constants/separation = 20
-alignment = 1
-
-[node name="GeriButonu" type="Button" parent="NasilOynanirPaneli/VBoxContainer/HBoxContainer" unique_id=1978553111]
-custom_minimum_size = Vector2(55, 35)
-layout_mode = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_5fp0f")
-theme_override_styles/hover = SubResource("StyleBoxFlat_vmfb6")
-text = "< Geri"
-
-[node name="SayfaLabel" type="Label" parent="NasilOynanirPaneli/VBoxContainer/HBoxContainer" unique_id=1756906371]
-layout_mode = 2
-
-[node name="IleriButonu" type="Button" parent="NasilOynanirPaneli/VBoxContainer/HBoxContainer" unique_id=1533523440]
-custom_minimum_size = Vector2(55, 35)
-layout_mode = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_l4xj2")
-theme_override_styles/hover = SubResource("StyleBoxFlat_kg1oe")
-text = "İleri >"
-
-[node name="KapatButonu" type="Button" parent="NasilOynanirPaneli/VBoxContainer" unique_id=1500152265]
-custom_minimum_size = Vector2(140, 36)
-layout_mode = 2
-size_flags_horizontal = 4
-theme_override_styles/normal = SubResource("StyleBoxFlat_5kivf")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cvv3b")
-text = "TAMAM
-"
-
 [connection signal="pressed" from="VBoxContainer/oynabuton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/ayarlarbuton" to="." method="_on_ayarlarbuton_pressed"]
 [connection signal="pressed" from="VBoxContainer/cikisbuton" to="." method="_on_cikisbuton_pressed"]
@@ -670,4 +572,6 @@ text = "TAMAM
 [connection signal="pressed" from="BolumlerPaneli/HBoxContainer/Bolum1" to="." method="_on_bolum_1_pressed"]
 [connection signal="pressed" from="BolumlerPaneli/HBoxContainer/Bolum2" to="." method="_on_bolum_2_pressed"]
 [connection signal="pressed" from="BolumlerPaneli/HBoxContainer/Bolum3" to="." method="_on_bolum_3_pressed"]
+[connection signal="pressed" from="BolumlerPaneli/HBoxContainer/Bolum4" to="." method="_on_bolum_4_pressed"]
+[connection signal="pressed" from="BolumlerPaneli/HBoxContainer/Bolum5" to="." method="_on_bolum_5_pressed"]
 [connection signal="pressed" from="BolumlerPaneli/KapatButonu" to="." method="_on_kapat_butonu_pressed"]

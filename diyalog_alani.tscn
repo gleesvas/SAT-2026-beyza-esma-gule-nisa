@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cix77q8vbm2n4"]
+
+[ext_resource type="Script" uid="uid://csst7bqywk4q5" path="res://diyalog_alani.gd" id="1_0wetu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qirbi"]
+
+[node name="DiyalogAlani" type="Area2D" unique_id=147548291]
+script = ExtResource("1_0wetu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=785919432]
+shape = SubResource("RectangleShape2D_qirbi")

@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://bol4agsvqhme6"]
+
+[ext_resource type="Script" uid="uid://dhahaj5x651d5" path="res://diyalog_kutusu.gd" id="1_8xoyw"]
+[ext_resource type="Texture2D" uid="uid://of31h00mmdtf" path="res://karakterler1.png" id="2_iapwk"]
+[ext_resource type="Texture2D" uid="uid://c7yedqp3fwshw" path="res://Shadow.png" id="3_p713f"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iapwk"]
+content_margin_left = 14.0
+content_margin_top = 14.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.078431375, 0.09803922, 0.15686275, 0.6784314)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.5568628, 0.42352942, 0.9372549, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+
+[node name="DiyalogKutusu" type="CanvasLayer" unique_id=910744367]
+layer = 11
+script = ExtResource("1_8xoyw")
+light_portre = ExtResource("2_iapwk")
+shadow_portre = ExtResource("3_p713f")
+
+[node name="AnaPanel" type="PanelContainer" parent="." unique_id=99093037]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 120.0
+offset_top = -190.0
+offset_right = -120.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_iapwk")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="AnaPanel" unique_id=1795122553]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MetinKutusu" type="PanelContainer" parent="AnaPanel/HBoxContainer" unique_id=1196143511]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="AnaPanel/HBoxContainer/MetinKutusu" unique_id=1380248840]
+layout_mode = 2
+
+[node name="MetinLabel" type="Label" parent="AnaPanel/HBoxContainer/MetinKutusu/VBoxContainer" unique_id=1123225857]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3
+
+[node name="DevamLabel" type="Label" parent="AnaPanel/HBoxContainer/MetinKutusu/VBoxContainer" unique_id=604971020]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "▼ [ Enter]  "
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="SagTaraf" type="VBoxContainer" parent="AnaPanel/HBoxContainer" unique_id=862159726]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="PortrePanel" type="PanelContainer" parent="AnaPanel/HBoxContainer/SagTaraf" unique_id=2059948810]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PortreRect" type="TextureRect" parent="AnaPanel/HBoxContainer/SagTaraf/PortrePanel" unique_id=1071848146]
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="IsimPanel" type="PanelContainer" parent="AnaPanel/HBoxContainer/SagTaraf" unique_id=2099663590]
+layout_mode = 2
+
+[node name="IsimLabel" type="Label" parent="AnaPanel/HBoxContainer/SagTaraf/IsimPanel" unique_id=495205542]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "LIGHT
+"
+horizontal_alignment = 1

@@ -14,6 +14,7 @@ func _ready() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.is_in_group("players"):
 		is_down = !is_down
+		MuzikYonetici.efekt_cal("res://salter_sesi.mp3")
 		print("Şaltere basıldı! Yeni durum: ", is_down)
 		
 		if $Sprite2D:

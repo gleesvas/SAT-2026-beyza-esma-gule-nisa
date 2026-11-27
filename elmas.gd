@@ -32,6 +32,7 @@ func _suzülme_animasyonu_baslat() -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if body is CharacterBody2D:
+	if body is CharacterBody2D and is_in_group("elmaslar"):
 		remove_from_group("elmaslar")
+		MuzikYonetici.efekt_cal("res://elmas_sesi.mp3")
 		queue_free()

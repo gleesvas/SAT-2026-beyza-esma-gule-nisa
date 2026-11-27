@@ -1,0 +1,231 @@
+[gd_scene format=3 uid="uid://c55axjhukfo42"]
+
+[ext_resource type="Script" uid="uid://dwqlbk8jho200" path="res://oyun_arayuzu.gd" id="1_ffnym"]
+[ext_resource type="Texture2D" uid="uid://b3t656ayjh7sk" path="res://scenes/morelmas.png" id="2_jdx7h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jdx7h"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.05882353, 0.07450981, 0.11764706, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.49803922, 0.54901963, 0.5529412, 0)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="LabelSettings" id="LabelSettings_jdx7h"]
+font_size = 25
+font_color = Color(0.44313726, 0.52156866, 0.7882353, 1)
+outline_size = 5
+outline_color = Color(0.019607844, 0.039215688, 0.09411765, 1)
+shadow_size = 3
+shadow_color = Color(0, 0, 0, 0.6666667)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_bksd8"]
+font_size = 25
+font_color = Color(0.44313726, 0.52156866, 0.7882353, 1)
+outline_size = 5
+outline_color = Color(0.019607844, 0.039215688, 0.09411765, 1)
+shadow_size = 3
+shadow_color = Color(0, 0, 0, 0.6666667)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bmshb"]
+bg_color = Color(0.1254902, 0.14117648, 0.24705882, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rifrk"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bksd8"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lo2i2"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xpipy"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 24
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ivae"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4o0u1"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="OyunArayuzu" type="CanvasLayer" unique_id=459822074]
+script = ExtResource("1_ffnym")
+
+[node name="HudPanel" type="PanelContainer" parent="." unique_id=499429123]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -324.0
+offset_top = -20.0
+offset_bottom = 67.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jdx7h")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HudPanel" unique_id=1830923571]
+layout_mode = 2
+theme_override_constants/separation = -15
+alignment = 2
+
+[node name="ElmasIcon" type="TextureRect" parent="HudPanel/HBoxContainer" unique_id=676710233]
+custom_minimum_size = Vector2(68, 68)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_jdx7h")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ElmasLabel" type="Label" parent="HudPanel/HBoxContainer" unique_id=1561044775]
+layout_mode = 2
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+text = ": 0 / 0"
+label_settings = SubResource("LabelSettings_jdx7h")
+
+[node name="SureLabel" type="Label" parent="HudPanel/HBoxContainer" unique_id=2028115891]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "Süre: 00:00.0"
+label_settings = SubResource("LabelSettings_bksd8")
+
+[node name="KazanmaArkaPlan" type="ColorRect" parent="." unique_id=993912738]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.09019608)
+
+[node name="Panel" type="Panel" parent="KazanmaArkaPlan" unique_id=83408055]
+custom_minimum_size = Vector2(420, 280)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bmshb")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="KazanmaArkaPlan/Panel" unique_id=374507747]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="BaslikLabel" type="Label" parent="KazanmaArkaPlan/Panel/VBoxContainer" unique_id=13617524]
+layout_mode = 2
+text = "BÖLÜM TAMAMLANDI!"
+horizontal_alignment = 1
+
+[node name="SureSonucLabel" type="Label" parent="KazanmaArkaPlan/Panel/VBoxContainer" unique_id=1715987522]
+layout_mode = 2
+text = "Tamamlama Süresi: 00:00.0"
+horizontal_alignment = 1
+
+[node name="SonrakiBolumButon" type="Button" parent="KazanmaArkaPlan/Panel/VBoxContainer" unique_id=1904947042]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_rifrk")
+theme_override_styles/hover = SubResource("StyleBoxFlat_bksd8")
+text = "SONRAKİ BÖLÜM"
+
+[node name="YenidenDeneButon" type="Button" parent="KazanmaArkaPlan/Panel/VBoxContainer" unique_id=1546434180]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_lo2i2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xpipy")
+text = "YENİDEN DENE"
+
+[node name="AnaMenuButon" type="Button" parent="KazanmaArkaPlan/Panel/VBoxContainer" unique_id=1872819921]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_8ivae")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4o0u1")
+text = "ANA MENÜ"

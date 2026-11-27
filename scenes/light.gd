@@ -37,6 +37,7 @@ func _physics_process(delta: float) -> void:
 	# Zıplama Kontrolü
 	if jump_pressed and is_on_floor():
 		velocity.y = jump_velocity
+		MuzikYonetici.efekt_cal("res://ziplama_sesi.mp3", -4.0)
 
 	# Yön ve Hareket
 	var direction := 0.0
@@ -64,7 +65,7 @@ func _physics_process(delta: float) -> void:
 
 	# Düşme kontrolü
 	if global_position.y > 1200.0:
-		respawn()
+		OlumEkrani.goster()
 
 
 ## Başlangıç noktasını belirler.
