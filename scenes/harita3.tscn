@@ -212,18 +212,22 @@
 [ext_resource type="Texture2D" uid="uid://cobmgunixxdm5" path="res://scenes/Stone 1/Textured-Stone_01-32x32-098.png" id="210_w0avh"]
 [ext_resource type="Script" uid="uid://cv68cc3bvaivl" path="res://scenes/harita_1.gd" id="211_21rre"]
 [ext_resource type="PackedScene" uid="uid://cc1dlmxuwpvhp" path="res://scenes/shadow.tscn" id="212_g035l"]
-[ext_resource type="PackedScene" uid="uid://c30odemsgq6wl" path="res://scenes/ui.tscn" id="212_pbnxk"]
+[ext_resource type="Script" uid="uid://cyba0fdyjnas2" path="res://scenes/ui.gd" id="212_gpfrf"]
+[ext_resource type="Texture2D" uid="uid://tk1nk6vrjtwn" path="res://scenes/pngwing.com (6).png" id="213_wk5ij"]
+[ext_resource type="Script" uid="uid://dgx7okirma7i0" path="res://scenes/duraklat_butonu.gd" id="214_rvs0e"]
 [ext_resource type="PackedScene" uid="uid://biyqv4asxixng" path="res://scenes/light.tscn" id="214_sn45s"]
 [ext_resource type="Script" uid="uid://krrnc5tsqxtd" path="res://scenes/light.gd" id="215_74n2n"]
 [ext_resource type="PackedScene" uid="uid://c28j4nimnpokd" path="res://portal.tscn" id="216_jilpb"]
 [ext_resource type="PackedScene" uid="uid://p40qdkkjmttj" path="res://salter.tscn" id="217_6gyd2"]
 [ext_resource type="PackedScene" uid="uid://83nd1488304w" path="res://asansor.tscn" id="218_xidpr"]
+[ext_resource type="PackedScene" uid="uid://csguifui2t6le" path="res://beyaz_elmas.tscn" id="220_wk5ij"]
 [ext_resource type="PackedScene" uid="uid://c3mbikcc8rfuf" path="res://kapiyan.tscn" id="221_edoh5"]
 [ext_resource type="PackedScene" uid="uid://di3tacc2ukr22" path="res://dusme3luk.tscn" id="222_nutng"]
 [ext_resource type="PackedScene" uid="uid://bds5oepjce5u1" path="res://blok.tscn" id="222_qheg4"]
 [ext_resource type="PackedScene" uid="uid://c6wqaf1knla6i" path="res://dusme.tscn" id="223_nutng"]
 [ext_resource type="Script" uid="uid://803nm3jwdc2o" path="res://dusme.gd" id="223_pbnxk"]
 [ext_resource type="PackedScene" uid="uid://bbobehf6l2f3b" path="res://elmas.tscn" id="226_gpfrf"]
+[ext_resource type="PackedScene" uid="uid://ca3y3gcqcbn1v" path="res://alien.tscn" id="228_rvs0e"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_uabmt"]
 
@@ -7457,6 +7461,165 @@ sources/207 = SubResource("TileSetAtlasSource_llaf5")
 sources/208 = SubResource("TileSetAtlasSource_p1ebn")
 sources/209 = SubResource("TileSetAtlasSource_yu6r4")
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8m5fs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0uaun"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nw8bw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cwwqu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c3103"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yfs44"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_uk3sw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pdxuk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6t50o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nbdym"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bmshb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yfs44"]
+bg_color = Color(0.1254902, 0.14117648, 0.24705882, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5kivf"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yev5y"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_osdsj"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wm3ai"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5fp0f"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8dubc"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l4xj2"]
+bg_color = Color(0.08235294, 0.043137256, 0.21960784, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p7vwb"]
+bg_color = Color(0.15686275, 0.09411765, 0.3647059, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2901961, 0.43529412, 0.64705884, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gdt2y"]
+bg_color = Color(0.6, 0.6, 1, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qirbi"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.21960784, 0.7411765, 0.972549, 0)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+expand_margin_left = 18.0
+expand_margin_top = 18.0
+expand_margin_right = 6.0
+expand_margin_bottom = 6.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_o0c6j"]
+font_size = 25
+font_color = Color(0.44313726, 0.52156866, 0.7882353, 1)
+outline_size = 5
+outline_color = Color(0.019607844, 0.039215688, 0.09411765, 1)
+shadow_size = 3
+shadow_color = Color(0, 0, 0, 0.6666667)
+shadow_offset = Vector2(2, 2)
+
 [node name="Node2D" type="Node2D" unique_id=2023799295]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=2014394768]
@@ -7465,7 +7628,139 @@ tile_map_data = PackedByteArray("AAD8/wIAzQAAAAgAAAD8/wMAzQAAAAgAAAD8/wQAzQAAAAg
 tile_set = SubResource("TileSet_jqplm")
 script = ExtResource("211_21rre")
 
-[node name="UI" parent="TileMapLayer" unique_id=353903735 instance=ExtResource("212_pbnxk")]
+[node name="UI" type="CanvasLayer" parent="TileMapLayer" unique_id=353903735]
+process_mode = 3
+script = ExtResource("212_gpfrf")
+
+[node name="DuraklatButonu" type="Button" parent="TileMapLayer/UI" unique_id=1763626094]
+offset_left = 3.0
+offset_top = 6.0
+offset_right = 63.0
+offset_bottom = 66.0
+pivot_offset = Vector2(30, 30)
+theme_override_font_sizes/font_size = 30
+theme_override_icons/icon = ExtResource("213_wk5ij")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_8m5fs")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_0uaun")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_nw8bw")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_cwwqu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_c3103")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_yfs44")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_uk3sw")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_pdxuk")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_6t50o")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_nbdym")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bmshb")
+expand_icon = true
+script = ExtResource("214_rvs0e")
+
+[node name="DuraklatPaneli" type="Panel" parent="TileMapLayer/UI" unique_id=1019991830]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.0
+offset_top = -220.0
+offset_right = 190.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_yfs44")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TileMapLayer/UI/DuraklatPaneli" unique_id=1139873957]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.5
+offset_top = -50.5
+offset_right = 70.5
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="DevamEtButonu" type="Button" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer" unique_id=999938583]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_5kivf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yev5y")
+text = "Devam Et
+"
+
+[node name="YenidenBaslaButonu" type="Button" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer" unique_id=1973352451]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_osdsj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wm3ai")
+text = "Yeniden Başla
+"
+
+[node name="AnaMenuButonu" type="Button" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer" unique_id=1505824493]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_5fp0f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8dubc")
+text = "Ana Menüye Dön"
+
+[node name="CikisButonu" type="Button" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer" unique_id=1269477385]
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_l4xj2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_p7vwb")
+text = "Çıkış Yap"
+
+[node name="SesLabel" type="Label" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer" unique_id=1046149586]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Genel Ses"
+horizontal_alignment = 1
+
+[node name="Seslider" type="HSlider" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer" unique_id=1587770417]
+layout_mode = 2
+value = 100.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer" unique_id=1986965867]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="MuzikButon" type="Button" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer/HBoxContainer" unique_id=937229306]
+custom_minimum_size = Vector2(72, 46)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_5kivf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yev5y")
+text = "Müzik: Açık"
+
+[node name="EfektButon" type="Button" parent="TileMapLayer/UI/DuraklatPaneli/VBoxContainer/HBoxContainer" unique_id=560893536]
+custom_minimum_size = Vector2(72, 46)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_5kivf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yev5y")
+text = "Sesler: Açık"
+
+[node name="BolumRozeti" type="PanelContainer" parent="TileMapLayer/UI" unique_id=377648615]
+self_modulate = Color(0, 0, 0, 1)
+offset_left = 80.0
+offset_top = 18.0
+offset_right = 120.0
+offset_bottom = 58.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_gdt2y")
+
+[node name="BolumLabel" type="Label" parent="TileMapLayer/UI/BolumRozeti" unique_id=522638132]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_qirbi")
+text = "◈  BÖLÜM 1  ◈"
+label_settings = SubResource("LabelSettings_o0c6j")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Shadow" parent="TileMapLayer" unique_id=1379353057 instance=ExtResource("212_g035l")]
 position = Vector2(531, -269)
@@ -7481,6 +7776,54 @@ next_scene_path = "uid://d20065mia66p1"
 [node name="salter" parent="TileMapLayer" unique_id=514298822 node_paths=PackedStringArray("target_asansor") instance=ExtResource("217_6gyd2")]
 position = Vector2(182, -33)
 target_asansor = NodePath("../../Asansor")
+
+[node name="BeyazElmas" parent="TileMapLayer" unique_id=35817674 instance=ExtResource("220_wk5ij")]
+position = Vector2(392, -298)
+
+[node name="BeyazElmas2" parent="TileMapLayer" unique_id=1940468647 instance=ExtResource("220_wk5ij")]
+position = Vector2(336, -272)
+
+[node name="BeyazElmas3" parent="TileMapLayer" unique_id=1901076847 instance=ExtResource("220_wk5ij")]
+position = Vector2(280, -297)
+
+[node name="BeyazElmas4" parent="TileMapLayer" unique_id=114540978 instance=ExtResource("220_wk5ij")]
+position = Vector2(224, -272)
+
+[node name="BeyazElmas5" parent="TileMapLayer" unique_id=1287411170 instance=ExtResource("220_wk5ij")]
+position = Vector2(168, -298)
+
+[node name="BeyazElmas7" parent="TileMapLayer" unique_id=1774346716 instance=ExtResource("220_wk5ij")]
+position = Vector2(48, -191)
+
+[node name="BeyazElmas8" parent="TileMapLayer" unique_id=59514088 instance=ExtResource("220_wk5ij")]
+position = Vector2(153, -192)
+
+[node name="BeyazElmas9" parent="TileMapLayer" unique_id=958183723 instance=ExtResource("220_wk5ij")]
+position = Vector2(265, -192)
+
+[node name="BeyazElmas10" parent="TileMapLayer" unique_id=574557326 instance=ExtResource("220_wk5ij")]
+position = Vector2(-7, -112)
+
+[node name="BeyazElmas11" parent="TileMapLayer" unique_id=1113234382 instance=ExtResource("220_wk5ij")]
+position = Vector2(289, -112)
+
+[node name="BeyazElmas12" parent="TileMapLayer" unique_id=1282120304 instance=ExtResource("220_wk5ij")]
+position = Vector2(96, -111)
+
+[node name="BeyazElmas13" parent="TileMapLayer" unique_id=583222653 instance=ExtResource("220_wk5ij")]
+position = Vector2(-8, -31)
+
+[node name="BeyazElmas14" parent="TileMapLayer" unique_id=1724628177 instance=ExtResource("220_wk5ij")]
+position = Vector2(-8, 34)
+
+[node name="BeyazElmas15" parent="TileMapLayer" unique_id=350749655 instance=ExtResource("220_wk5ij")]
+position = Vector2(73, 49)
+
+[node name="BeyazElmas16" parent="TileMapLayer" unique_id=1275328430 instance=ExtResource("220_wk5ij")]
+position = Vector2(361, 50)
+
+[node name="BeyazElmas17" parent="TileMapLayer" unique_id=986275135 instance=ExtResource("220_wk5ij")]
+position = Vector2(209, 114)
 
 [node name="Asansor" parent="." unique_id=1938578459 instance=ExtResource("218_xidpr")]
 position = Vector2(71, 302)
@@ -7534,24 +7877,6 @@ script = ExtResource("223_pbnxk")
 position = Vector2(901, 142)
 script = ExtResource("223_pbnxk")
 
-[node name="Elmas" parent="." unique_id=1762420904 instance=ExtResource("226_gpfrf")]
-position = Vector2(470, 94)
-
-[node name="Elmas2" parent="." unique_id=1990849328 instance=ExtResource("226_gpfrf")]
-position = Vector2(414, 121)
-
-[node name="Elmas3" parent="." unique_id=876932355 instance=ExtResource("226_gpfrf")]
-position = Vector2(358, 94)
-
-[node name="Elmas4" parent="." unique_id=1887831399 instance=ExtResource("226_gpfrf")]
-position = Vector2(302, 120)
-
-[node name="Elmas5" parent="." unique_id=597922075 instance=ExtResource("226_gpfrf")]
-position = Vector2(246, 95)
-
-[node name="Elmas6" parent="." unique_id=1077481808 instance=ExtResource("226_gpfrf")]
-position = Vector2(175, 120)
-
 [node name="Elmas7" parent="." unique_id=953221483 instance=ExtResource("226_gpfrf")]
 position = Vector2(678, 94)
 
@@ -7567,71 +7892,29 @@ position = Vector2(735, 120)
 [node name="Elmas11" parent="." unique_id=1413494282 instance=ExtResource("226_gpfrf")]
 position = Vector2(847, 118)
 
-[node name="Elmas12" parent="." unique_id=814542766 instance=ExtResource("226_gpfrf")]
-position = Vector2(958, 117)
-
-[node name="Elmas13" parent="." unique_id=832457420 instance=ExtResource("226_gpfrf")]
-position = Vector2(127, 200)
-
-[node name="Elmas14" parent="." unique_id=962631119 instance=ExtResource("226_gpfrf")]
-position = Vector2(230, 200)
-
-[node name="Elmas15" parent="." unique_id=1200677647 instance=ExtResource("226_gpfrf")]
-position = Vector2(343, 200)
-
-[node name="Elmas16" parent="." unique_id=1790396261 instance=ExtResource("226_gpfrf")]
-position = Vector2(287, 279)
-
-[node name="Elmas17" parent="." unique_id=286902625 instance=ExtResource("226_gpfrf")]
-position = Vector2(174, 279)
-
-[node name="Elmas18" parent="." unique_id=454832452 instance=ExtResource("226_gpfrf")]
-position = Vector2(863, 199)
-
 [node name="Elmas19" parent="." unique_id=1196129664 instance=ExtResource("226_gpfrf")]
-position = Vector2(752, 198)
+position = Vector2(696, 199)
 
 [node name="Elmas20" parent="." unique_id=562746401 instance=ExtResource("226_gpfrf")]
-position = Vector2(974, 199)
-
-[node name="Elmas21" parent="." unique_id=1940357395 instance=ExtResource("226_gpfrf")]
-position = Vector2(631, 198)
-
-[node name="Elmas22" parent="." unique_id=459893873 instance=ExtResource("226_gpfrf")]
-position = Vector2(686, 263)
+position = Vector2(950, 198)
 
 [node name="Elmas23" parent="." unique_id=1935248463 instance=ExtResource("226_gpfrf")]
 position = Vector2(800, 279)
 
-[node name="Elmas24" parent="." unique_id=274633577 instance=ExtResource("226_gpfrf")]
-position = Vector2(911, 279)
-
 [node name="Elmas25" parent="." unique_id=1125726262 instance=ExtResource("226_gpfrf")]
-position = Vector2(992, 359)
-
-[node name="Elmas26" parent="." unique_id=374475999 instance=ExtResource("226_gpfrf")]
-position = Vector2(863, 359)
+position = Vector2(935, 359)
 
 [node name="Elmas27" parent="." unique_id=1806672284 instance=ExtResource("226_gpfrf")]
-position = Vector2(750, 361)
+position = Vector2(791, 359)
 
 [node name="Elmas28" parent="." unique_id=1312660951 instance=ExtResource("226_gpfrf")]
-position = Vector2(639, 344)
-
-[node name="Elmas29" parent="." unique_id=1809870092 instance=ExtResource("226_gpfrf")]
-position = Vector2(543, 343)
-
-[node name="Elmas30" parent="." unique_id=2092322319 instance=ExtResource("226_gpfrf")]
-position = Vector2(334, 359)
+position = Vector2(582, 344)
 
 [node name="Elmas31" parent="." unique_id=251345428 instance=ExtResource("226_gpfrf")]
-position = Vector2(415, 359)
+position = Vector2(352, 358)
 
 [node name="Elmas32" parent="." unique_id=878849525 instance=ExtResource("226_gpfrf")]
-position = Vector2(879, 567)
-
-[node name="Elmas33" parent="." unique_id=640151090 instance=ExtResource("226_gpfrf")]
-position = Vector2(1007, 566)
+position = Vector2(919, 565)
 
 [node name="Elmas34" parent="." unique_id=1420085016 instance=ExtResource("226_gpfrf")]
 position = Vector2(767, 550)
@@ -7648,20 +7931,37 @@ position = Vector2(430, 568)
 [node name="Elmas38" parent="." unique_id=947980470 instance=ExtResource("226_gpfrf")]
 position = Vector2(272, 568)
 
-[node name="Elmas39" parent="." unique_id=290681521 instance=ExtResource("226_gpfrf")]
-position = Vector2(71, 279)
+[node name="Alien" parent="." unique_id=1395889981 instance=ExtResource("228_rvs0e")]
+position = Vector2(877, 205)
 
-[node name="Elmas40" parent="." unique_id=1717462122 instance=ExtResource("226_gpfrf")]
-position = Vector2(71, 358)
+[node name="Alien2" parent="." unique_id=878751377 instance=ExtResource("228_rvs0e")]
+position = Vector2(261, 204)
 
-[node name="Elmas41" parent="." unique_id=1181991505 instance=ExtResource("226_gpfrf")]
-position = Vector2(71, 423)
+[node name="Alien3" parent="." unique_id=110204202 instance=ExtResource("228_rvs0e")]
+position = Vector2(413, 285)
 
-[node name="Elmas42" parent="." unique_id=291370292 instance=ExtResource("226_gpfrf")]
-position = Vector2(151, 438)
+[node name="Alien4" parent="." unique_id=111040581 instance=ExtResource("228_rvs0e")]
+position = Vector2(964, 574)
 
-[node name="Elmas43" parent="." unique_id=793225707 instance=ExtResource("226_gpfrf")]
-position = Vector2(287, 503)
+[node name="Alien5" parent="." unique_id=309030698 instance=ExtResource("228_rvs0e")]
+position = Vector2(996, 365)
 
-[node name="Elmas44" parent="." unique_id=229876274 instance=ExtResource("226_gpfrf")]
-position = Vector2(439, 440)
+[node name="Alien6" parent="." unique_id=1578629975 instance=ExtResource("228_rvs0e")]
+position = Vector2(381, 365)
+
+[node name="Alien7" parent="." unique_id=518416665 instance=ExtResource("228_rvs0e")]
+position = Vector2(830, 366)
+
+[node name="Alien8" parent="." unique_id=720982618 instance=ExtResource("228_rvs0e")]
+position = Vector2(337, 574)
+
+[node name="Alien9" parent="." unique_id=1944334905 instance=ExtResource("228_rvs0e")]
+position = Vector2(138, 575)
+
+[node name="SiyahElmas" parent="." unique_id=953908115 instance=ExtResource("226_gpfrf")]
+position = Vector2(1070, 316)
+
+[node name="SiyahElmas2" parent="." unique_id=474340515 instance=ExtResource("226_gpfrf")]
+position = Vector2(814, 198)
+
+[connection signal="pressed" from="TileMapLayer/UI/DuraklatPaneli/VBoxContainer/YenidenBaslaButonu" to="TileMapLayer/UI" method="_on_yeniden_basla_butonu_pressed"]

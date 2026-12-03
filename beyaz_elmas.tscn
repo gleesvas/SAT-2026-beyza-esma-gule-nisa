@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://csguifui2t6le"]
+
+[ext_resource type="Texture2D" uid="uid://c8cgrvkrcr80j" path="res://scenes/beyazelmas.png" id="1_6w5sr"]
+[ext_resource type="Script" uid="uid://yg31pxb5gym4" path="res://elmas.gd" id="1_salfi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lavqh"]
+
+[node name="BeyazElmas" type="Area2D" unique_id=35817674]
+script = ExtResource("1_salfi")
+elmas_turu = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=952250246]
+position = Vector2(0, 5.9604645e-08)
+scale = Vector2(0.82857144, 0.8000001)
+texture = ExtResource("1_6w5sr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=503716007]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1603795155]
+shape = SubResource("CircleShape2D_lavqh")

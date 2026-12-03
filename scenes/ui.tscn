@@ -252,6 +252,7 @@ text = "Çıkış Yap"
 
 [node name="SesLabel" type="Label" parent="DuraklatPaneli/VBoxContainer" unique_id=1046149586]
 layout_mode = 2
+theme_override_font_sizes/font_size = 18
 text = "Genel Ses"
 horizontal_alignment = 1
 
@@ -261,18 +262,18 @@ value = 100.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="DuraklatPaneli/VBoxContainer" unique_id=1986965867]
 layout_mode = 2
-theme_override_constants/separation = 12
+theme_override_constants/separation = 20
 alignment = 1
 
 [node name="MuzikButon" type="Button" parent="DuraklatPaneli/VBoxContainer/HBoxContainer" unique_id=937229306]
-custom_minimum_size = Vector2(150, 0)
+custom_minimum_size = Vector2(72, 46)
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_5kivf")
 theme_override_styles/hover = SubResource("StyleBoxFlat_yev5y")
 text = "Müzik: Açık"
 
 [node name="EfektButon" type="Button" parent="DuraklatPaneli/VBoxContainer/HBoxContainer" unique_id=560893536]
-custom_minimum_size = Vector2(150, 0)
+custom_minimum_size = Vector2(72, 46)
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_5kivf")
 theme_override_styles/hover = SubResource("StyleBoxFlat_yev5y")

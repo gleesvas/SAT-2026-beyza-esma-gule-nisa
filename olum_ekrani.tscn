@@ -102,7 +102,8 @@ alignment = 1
 
 [node name="BaslikLabel" type="Label" parent="ArkaPlan/Panel/VBoxContainer" unique_id=312648670]
 layout_mode = 2
-text = "OYUN BİTTİ"
+theme_override_font_sizes/font_size = 25
+text = "◈ OYUN BİTTİ ◈"
 horizontal_alignment = 1
 
 [node name="YenidenDeneButon" type="Button" parent="ArkaPlan/Panel/VBoxContainer" unique_id=1462842229]

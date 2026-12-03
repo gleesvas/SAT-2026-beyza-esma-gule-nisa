@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://bnd3fp6kkee3n"]
+
+[ext_resource type="Script" uid="uid://jdxlif718trs" path="res://karadelik.gd" id="1_uhl2t"]
+[ext_resource type="Texture2D" uid="uid://c3ak632ma1a58" path="res://portal-Sheet (1).png" id="2_56luj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ef3v5"]
+atlas = ExtResource("2_56luj")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_grrij"]
+atlas = ExtResource("2_56luj")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6r214"]
+atlas = ExtResource("2_56luj")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2pgh4"]
+atlas = ExtResource("2_56luj")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wtc1a"]
+atlas = ExtResource("2_56luj")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w8rct"]
+atlas = ExtResource("2_56luj")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8kna"]
+atlas = ExtResource("2_56luj")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0a7dg"]
+atlas = ExtResource("2_56luj")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qirbi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ef3v5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_grrij")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6r214")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2pgh4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wtc1a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w8rct")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8kna")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0a7dg")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qirbi"]
+size = Vector2(63, 11)
+
+[node name="Karadelik" type="Area2D" unique_id=665749149]
+z_index = 1
+script = ExtResource("1_uhl2t")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=583291836]
+modulate = Color(0.07058824, 0.05490196, 0.10980392, 1)
+position = Vector2(11.839019, -5.174999e-07)
+rotation = -1.5707964
+scale = Vector2(0.46691835, 1.3562727)
+sprite_frames = SubResource("SpriteFrames_qirbi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=450712030]
+position = Vector2(13.5, 0.5)
+shape = SubResource("RectangleShape2D_qirbi")

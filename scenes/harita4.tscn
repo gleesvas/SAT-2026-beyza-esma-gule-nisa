@@ -226,6 +226,7 @@
 [ext_resource type="PackedScene" uid="uid://c3mbikcc8rfuf" path="res://kapiyan.tscn" id="224_go5ir"]
 [ext_resource type="PackedScene" uid="uid://ca3y3gcqcbn1v" path="res://alien.tscn" id="225_ct8a8"]
 [ext_resource type="PackedScene" uid="uid://bbobehf6l2f3b" path="res://elmas.tscn" id="226_omoqe"]
+[ext_resource type="PackedScene" uid="uid://csguifui2t6le" path="res://beyaz_elmas.tscn" id="227_edm26"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_uabmt"]
 
@@ -7845,10 +7846,10 @@ move_offset = Vector2(0, -440)
 position = Vector2(590, 182)
 
 [node name="Alien3" parent="TileMapLayer" unique_id=2083313709 instance=ExtResource("225_ct8a8")]
-position = Vector2(738, -8)
+position = Vector2(704, -9)
 
 [node name="Alien4" parent="TileMapLayer" unique_id=1020853286 instance=ExtResource("225_ct8a8")]
-position = Vector2(445, -75)
+position = Vector2(371, -72)
 
 [node name="Alien6" parent="TileMapLayer" unique_id=439934239 instance=ExtResource("225_ct8a8")]
 position = Vector2(681, -249)
@@ -7859,26 +7860,11 @@ position = Vector2(88, -249)
 [node name="Alien8" parent="TileMapLayer" unique_id=516693446 instance=ExtResource("225_ct8a8")]
 position = Vector2(714, 70)
 
-[node name="Elmas" parent="TileMapLayer" unique_id=1762420904 instance=ExtResource("226_omoqe")]
-position = Vector2(791, 179)
-
-[node name="Elmas2" parent="TileMapLayer" unique_id=634501009 instance=ExtResource("226_omoqe")]
-position = Vector2(678, 178)
-
-[node name="Elmas3" parent="TileMapLayer" unique_id=1346944150 instance=ExtResource("226_omoqe")]
-position = Vector2(419, 129)
-
 [node name="Elmas4" parent="TileMapLayer" unique_id=625418690 instance=ExtResource("226_omoqe")]
 position = Vector2(641, 68)
 
 [node name="Elmas5" parent="TileMapLayer" unique_id=1202840994 instance=ExtResource("226_omoqe")]
 position = Vector2(968, 64)
-
-[node name="Elmas6" parent="TileMapLayer" unique_id=1349731315 instance=ExtResource("226_omoqe")]
-position = Vector2(514, 17)
-
-[node name="Elmas7" parent="TileMapLayer" unique_id=1836573115 instance=ExtResource("226_omoqe")]
-position = Vector2(337, 130)
 
 [node name="Elmas8" parent="TileMapLayer" unique_id=1103617078 instance=ExtResource("226_omoqe")]
 position = Vector2(968, -34)
@@ -7901,41 +7887,11 @@ position = Vector2(584, -191)
 [node name="Elmas14" parent="TileMapLayer" unique_id=1282538631 instance=ExtResource("226_omoqe")]
 position = Vector2(776, -159)
 
-[node name="Elmas15" parent="TileMapLayer" unique_id=844207427 instance=ExtResource("226_omoqe")]
-position = Vector2(144, -254)
-
-[node name="Elmas16" parent="TileMapLayer" unique_id=1045403198 instance=ExtResource("226_omoqe")]
-position = Vector2(214, 22)
-
-[node name="Elmas17" parent="TileMapLayer" unique_id=558925805 instance=ExtResource("226_omoqe")]
-position = Vector2(55, 0)
-
-[node name="Elmas18" parent="TileMapLayer" unique_id=1687622518 instance=ExtResource("226_omoqe")]
-position = Vector2(183, -96)
-
-[node name="Elmas19" parent="TileMapLayer" unique_id=1491711696 instance=ExtResource("226_omoqe")]
-position = Vector2(119, -175)
-
 [node name="Elmas20" parent="TileMapLayer" unique_id=1835699997 instance=ExtResource("226_omoqe")]
-position = Vector2(771, -12)
+position = Vector2(809, -16)
 
 [node name="Elmas21" parent="TileMapLayer" unique_id=1632531449 instance=ExtResource("226_omoqe")]
-position = Vector2(487, -79)
-
-[node name="Elmas22" parent="TileMapLayer" unique_id=152608338 instance=ExtResource("226_omoqe")]
-position = Vector2(67, 98)
-
-[node name="Elmas23" parent="TileMapLayer" unique_id=1430710935 instance=ExtResource("226_omoqe")]
-position = Vector2(-1, 161)
-
-[node name="Elmas24" parent="TileMapLayer" unique_id=1931379073 instance=ExtResource("226_omoqe")]
-position = Vector2(2, -99)
-
-[node name="Elmas25" parent="TileMapLayer" unique_id=1966070098 instance=ExtResource("226_omoqe")]
-position = Vector2(1, 35)
-
-[node name="Elmas26" parent="TileMapLayer" unique_id=1381793022 instance=ExtResource("226_omoqe")]
-position = Vector2(1, -208)
+position = Vector2(537, -79)
 
 [node name="Alien2" parent="TileMapLayer" unique_id=1308785820 instance=ExtResource("225_ct8a8")]
 position = Vector2(145, 184)
@@ -7944,9 +7900,72 @@ position = Vector2(145, 184)
 position = Vector2(70, 184)
 
 [node name="Alien9" parent="TileMapLayer" unique_id=1059776151 instance=ExtResource("225_ct8a8")]
-position = Vector2(807, -8)
+position = Vector2(838, -9)
 
-[node name="Elmas" parent="." unique_id=265272336 instance=ExtResource("226_omoqe")]
-position = Vector2(250, 566)
+[node name="BeyazElmas" parent="TileMapLayer" unique_id=35817674 instance=ExtResource("227_edm26")]
+position = Vector2(464, -80)
+
+[node name="SiyahElmas" parent="TileMapLayer" unique_id=953908115 instance=ExtResource("226_omoqe")]
+position = Vector2(809, 66)
+
+[node name="SiyahElmas2" parent="TileMapLayer" unique_id=134307616 instance=ExtResource("226_omoqe")]
+position = Vector2(393, -79)
+
+[node name="Alien10" parent="TileMapLayer" unique_id=1824175470 instance=ExtResource("225_ct8a8")]
+position = Vector2(492, -72)
+
+[node name="BeyazElmas" parent="." unique_id=937060908 instance=ExtResource("227_edm26")]
+position = Vector2(594, 406)
+
+[node name="BeyazElmas2" parent="." unique_id=1222496824 instance=ExtResource("227_edm26")]
+position = Vector2(418, 486)
+
+[node name="BeyazElmas3" parent="." unique_id=1259770196 instance=ExtResource("227_edm26")]
+position = Vector2(250, 567)
+
+[node name="BeyazElmas4" parent="." unique_id=851566060 instance=ExtResource("227_edm26")]
+position = Vector2(86, 474)
+
+[node name="BeyazElmas5" parent="." unique_id=1188507324 instance=ExtResource("227_edm26")]
+position = Vector2(146, 486)
+
+[node name="BeyazElmas6" parent="." unique_id=436248941 instance=ExtResource("227_edm26")]
+position = Vector2(299, 406)
+
+[node name="BeyazElmas7" parent="." unique_id=1232294434 instance=ExtResource("227_edm26")]
+position = Vector2(266, 269)
+
+[node name="BeyazElmas8" parent="." unique_id=1594323132 instance=ExtResource("227_edm26")]
+position = Vector2(202, 214)
+
+[node name="BeyazElmas10" parent="." unique_id=126104366 instance=ExtResource("227_edm26")]
+position = Vector2(139, 390)
+
+[node name="BeyazElmas11" parent="." unique_id=333124784 instance=ExtResource("227_edm26")]
+position = Vector2(83, 296)
+
+[node name="BeyazElmas12" parent="." unique_id=1136312095 instance=ExtResource("227_edm26")]
+position = Vector2(82, 188)
+
+[node name="BeyazElmas13" parent="." unique_id=1187204460 instance=ExtResource("227_edm26")]
+position = Vector2(226, 135)
+
+[node name="BeyazElmas14" parent="." unique_id=916337984 instance=ExtResource("227_edm26")]
+position = Vector2(594, 199)
+
+[node name="BeyazElmas15" parent="." unique_id=4349083 instance=ExtResource("227_edm26")]
+position = Vector2(730, 199)
+
+[node name="Alien" parent="." unique_id=2111305925 instance=ExtResource("225_ct8a8")]
+position = Vector2(402, 206)
+
+[node name="Alien2" parent="." unique_id=787656669 instance=ExtResource("225_ct8a8")]
+position = Vector2(222, 222)
+
+[node name="SiyahElmas" parent="." unique_id=1377869094 instance=ExtResource("226_omoqe")]
+position = Vector2(523, 136)
+
+[node name="BeyazElmas16" parent="." unique_id=1324136227 instance=ExtResource("227_edm26")]
+position = Vector2(826, 374)
 
 [connection signal="pressed" from="TileMapLayer/UI/DuraklatPaneli/VBoxContainer/YenidenBaslaButonu" to="TileMapLayer/UI" method="_on_yeniden_basla_butonu_pressed"]

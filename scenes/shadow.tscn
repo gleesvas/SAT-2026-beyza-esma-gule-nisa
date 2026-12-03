@@ -55,6 +55,7 @@ animations = [{
 }]
 
 [node name="Shadow" type="CharacterBody2D" unique_id=1379353057]
+z_index = 5
 script = ExtResource("1_fvdbd")
 player_id = 2
 

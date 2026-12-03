@@ -1,18 +1,19 @@
 [gd_scene format=3 uid="uid://bbobehf6l2f3b"]
 
 [ext_resource type="Script" uid="uid://yg31pxb5gym4" path="res://elmas.gd" id="1_lavqh"]
-[ext_resource type="Texture2D" uid="uid://b3t656ayjh7sk" path="res://scenes/morelmas.png" id="2_lavqh"]
+[ext_resource type="Texture2D" uid="uid://c8v7hpxb3023p" path="res://scenes/siyahelmas.png" id="2_lavqh"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_qirbi"]
-radius = 8.0
+[sub_resource type="CircleShape2D" id="CircleShape2D_o0c6j"]
 
-[node name="Elmas" type="Area2D" unique_id=1762420904]
+[node name="SiyahElmas" type="Area2D" unique_id=953908115]
 script = ExtResource("1_lavqh")
-suzulme_mesafesi = 1.0
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=662887947]
-scale = Vector2(2.2333333, 2.382353)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1507827383]
+position = Vector2(-0.24999833, -1.0000013)
+scale = Vector2(0.7857143, 0.7999999)
 texture = ExtResource("2_lavqh")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=517289288]
-shape = SubResource("CircleShape2D_qirbi")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2131962994]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1201192716]
+shape = SubResource("CircleShape2D_o0c6j")

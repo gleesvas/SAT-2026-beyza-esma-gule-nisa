@@ -229,6 +229,7 @@
 [ext_resource type="PackedScene" uid="uid://bds5oepjce5u1" path="res://blok.tscn" id="225_0bk4o"]
 [ext_resource type="PackedScene" uid="uid://bol4agsvqhme6" path="res://diyalog_kutusu.tscn" id="226_ycfaj"]
 [ext_resource type="PackedScene" uid="uid://cix77q8vbm2n4" path="res://diyalog_alani.tscn" id="229_gvsrq"]
+[ext_resource type="PackedScene" uid="uid://csguifui2t6le" path="res://beyaz_elmas.tscn" id="230_cuau5"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_uabmt"]
 
@@ -7792,59 +7793,29 @@ position = Vector2(225, 54)
 [node name="Alien2" parent="." unique_id=514667840 instance=ExtResource("221_b7475")]
 position = Vector2(636, -217)
 
-[node name="Elmas" parent="." unique_id=1762420904 instance=ExtResource("224_s8845")]
-position = Vector2(168, 195)
-
 [node name="Elmas2" parent="." unique_id=568882646 instance=ExtResource("224_s8845")]
-position = Vector2(304, 159)
-
-[node name="Elmas3" parent="." unique_id=1833487046 instance=ExtResource("224_s8845")]
-position = Vector2(417, 193)
+position = Vector2(303, 159)
 
 [node name="Elmas4" parent="." unique_id=687775981 instance=ExtResource("224_s8845")]
 position = Vector2(528, 159)
 
-[node name="Elmas5" parent="." unique_id=1912407120 instance=ExtResource("224_s8845")]
-position = Vector2(632, 191)
-
-[node name="Elmas6" parent="." unique_id=796659839 instance=ExtResource("224_s8845")]
-position = Vector2(951, 191)
-
 [node name="Elmas7" parent="." unique_id=2056361770 instance=ExtResource("224_s8845")]
 position = Vector2(951, 88)
-
-[node name="Elmas8" parent="." unique_id=190356682 instance=ExtResource("224_s8845")]
-position = Vector2(808, 49)
 
 [node name="Elmas9" parent="." unique_id=1995906525 instance=ExtResource("224_s8845")]
 position = Vector2(559, 0)
 
-[node name="Elmas10" parent="." unique_id=703353049 instance=ExtResource("224_s8845")]
-position = Vector2(359, 48)
-
 [node name="Elmas11" parent="." unique_id=981197093 instance=ExtResource("224_s8845")]
 position = Vector2(138, 51)
 
-[node name="Elmas12" parent="." unique_id=744769566 instance=ExtResource("224_s8845")]
-position = Vector2(185, -97)
-
 [node name="Elmas13" parent="." unique_id=835960130 instance=ExtResource("224_s8845")]
-position = Vector2(417, -90)
-
-[node name="Elmas14" parent="." unique_id=1572098616 instance=ExtResource("224_s8845")]
-position = Vector2(662, -96)
+position = Vector2(359, -91)
 
 [node name="Elmas15" parent="." unique_id=17080759 instance=ExtResource("224_s8845")]
 position = Vector2(1000, -161)
 
-[node name="Elmas16" parent="." unique_id=1019260804 instance=ExtResource("224_s8845")]
-position = Vector2(745, -224)
-
 [node name="Elmas17" parent="." unique_id=2044000046 instance=ExtResource("224_s8845")]
 position = Vector2(487, -280)
-
-[node name="Elmas18" parent="." unique_id=2077416321 instance=ExtResource("224_s8845")]
-position = Vector2(359, -225)
 
 [node name="Elmas19" parent="." unique_id=32987892 instance=ExtResource("224_s8845")]
 position = Vector2(120, -222)
@@ -7857,7 +7828,7 @@ position = Vector2(864, -97)
 
 [node name="DiyalogAlani" parent="." unique_id=147548291 instance=ExtResource("229_gvsrq")]
 position = Vector2(135, 194)
-satirlar = Array[String](["Bu mor elmasları toplamalıyız! Hepsini almadan portal açılmayacak."])
+satirlar = Array[String](["Bu elmasları toplamalıyız! Hepsini almadan portal açılmayacak."])
 
 [node name="DiyalogAlani2" parent="." unique_id=299445117 instance=ExtResource("229_gvsrq")]
 position = Vector2(222, 197)
@@ -7883,5 +7854,38 @@ satirlar = Array[String](["Bu şalter ilerideki platformu tetikliyor olmalı..."
 position = Vector2(808, -92)
 konusan = 1
 satirlar = Array[String](["Bu cisim ile şuradaki yüksek yere ulaşabilirim gibi görünüyor.."])
+
+[node name="BeyazElmas" parent="." unique_id=35817674 instance=ExtResource("230_cuau5")]
+position = Vector2(176, 192)
+
+[node name="BeyazElmas2" parent="." unique_id=1377463190 instance=ExtResource("230_cuau5")]
+position = Vector2(425, 193)
+
+[node name="BeyazElmas3" parent="." unique_id=954659795 instance=ExtResource("230_cuau5")]
+position = Vector2(617, 193)
+
+[node name="BeyazElmas4" parent="." unique_id=449399961 instance=ExtResource("230_cuau5")]
+position = Vector2(952, 192)
+
+[node name="BeyazElmas5" parent="." unique_id=1968389639 instance=ExtResource("230_cuau5")]
+position = Vector2(808, 49)
+
+[node name="BeyazElmas6" parent="." unique_id=336804708 instance=ExtResource("230_cuau5")]
+position = Vector2(359, 49)
+
+[node name="BeyazElmas7" parent="." unique_id=1305049182 instance=ExtResource("230_cuau5")]
+position = Vector2(184, -95)
+
+[node name="BeyazElmas8" parent="." unique_id=183996697 instance=ExtResource("230_cuau5")]
+position = Vector2(663, -97)
+
+[node name="BeyazElmas9" parent="." unique_id=75805463 instance=ExtResource("230_cuau5")]
+position = Vector2(744, -223)
+
+[node name="BeyazElmas10" parent="." unique_id=349521060 instance=ExtResource("230_cuau5")]
+position = Vector2(359, -223)
+
+[node name="BeyazElmas11" parent="." unique_id=1473754074 instance=ExtResource("230_cuau5")]
+position = Vector2(473, -91)
 
 [connection signal="pressed" from="UI/DuraklatPaneli/VBoxContainer/YenidenBaslaButonu" to="UI" method="_on_yeniden_basla_butonu_pressed"]

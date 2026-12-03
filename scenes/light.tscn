@@ -40,6 +40,7 @@ animations = [{
 }]
 
 [node name="Light" type="CharacterBody2D" unique_id=412803545]
+z_index = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=587791480]
 position = Vector2(-2, -2.5)
